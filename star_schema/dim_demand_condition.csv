@@ -1,0 +1,4 @@
+demand_condition,risk_tier,driver_description
+Peak Drawdown (Cold & Calm),High Storage Stress,HDD > 12 and Wind < 15 km/h: simultaneous residential heating and gas-power surge
+Heating Load (Windy),Moderate Storage Stress,HDD > 12 and Wind >= 15 km/h: high heating demand offset by strong wind generation
+Refill Season,Injection / Recovery,HDD <= 12: mild weather allows net storage injection ahead of winter
