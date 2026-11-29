@@ -10,7 +10,7 @@ I built this pipeline to work with multi-source energy data across **Python, SQL
 
 ## Data Sources
 
-In European energy markets, gas and electricity are tightly linked—especially in winter when low wind output forces gas-fired power plants to ramp up at the exact same time residential heating demand peaks. To analyze that relationship, I combined three public datasets:
+In European energy markets, gas and electricity are tightly linked especially in winter when low wind output forces gas-fired power plants to ramp up at the exact same time residential heating demand peaks. To analyze that relationship, I combined three public datasets:
 
 * **Gas Storage (GIE AGSI+):** Daily German working gas inventory (`TWh`), fill level (`%`), and daily injection and withdrawal flows (`GWh/d`).
 * **Weather (Open-Meteo API):** Hourly 2m temperature (`°C`) and 10m wind speed (`km/h`) pulled via REST API for central Germany (`51.16° N, 10.45° E`).
