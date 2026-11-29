@@ -2,7 +2,7 @@
 
 This project looks at how winter temperatures, wind speeds, and gas-fired electricity generation affected Germany's underground natural gas storage between **January 1 and September 30, 2026** (**273 European Gas Days**).
 
-I built this pipeline to work with multi-source energy data across **Python, SQLite, Excel, and Power BI**—focusing on gas-day time alignment, statutory refill math, and the link between cold, low-wind weather and power-sector gas demand.
+I built this pipeline to work with multi-source energy data across **Python, SQLite, Excel, and Power BI** focusing on gas-day time alignment, statutory refill math, and the link between cold, low-wind weather and power-sector gas demand.
 
 ![Storage Security Dashboard](dashboard_preview.png)
 
@@ -40,7 +40,7 @@ In European energy markets, gas and electricity are tightly linked—especially 
 ### 1. Winter Storage Drawdown & Autumn Refill Deficit
 Heavy winter withdrawals drained **91.13 TWh** from German storage across January (**-61.50 TWh**) and February (**-29.63 TWh**), pushing fill levels down to a winter low of **20.46%** in February (with peak single-day withdrawals reaching **3,106.4 GWh/d**).
 
-From March through September, seven months of net injections (**+91.12 TWh**) restored inventory to **58.03% (143.63 TWh)** by September 30. That still left a **54.39 TWh deficit** below Germany's 80% EnWG November 1 statutory target (**198.02 TWh**)—requiring October injections to run at **3.6x** the average summer pace to close the gap on time.
+From March through September, seven months of net injections (**+91.12 TWh**) restored inventory to **58.03% (143.63 TWh)** by September 30. That still left a **54.39 TWh deficit** below Germany's 80% EnWG November 1 statutory target (**198.02 TWh**) requiring October injections to run at **3.6x** the average summer pace to close the gap on time.
 
 | Pre-Winter Storage Target | Target Inventory (TWh) | Deficit from Sep 30 (TWh) | Required Pace (GWh/d) | Multiple vs. Summer Pace | Est. LNG Cargoes (~1 TWh) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -51,7 +51,7 @@ From March through September, seven months of net injections (**+91.12 TWh**) re
 ### 2. Cold Weather & Low-Wind Power-Sector Coupling
 Across all cold days (`HDD > 12`), residential and industrial heating drove heavy net storage withdrawals averaging **1,245–1,281 GWh/d**. However, power-sector gas burn depended heavily on wind speeds:
 
-* On cold days when wind speeds fell below **15 km/h** (**66 days**), gas-fired electricity generation jumped from **206.07 GWh/d** (on windy cold days) to **278.34 GWh/d**—a **+35% increase** (**+72.27 GWh/d**).
+* On cold days when wind speeds fell below **15 km/h** (**66 days**), gas-fired electricity generation jumped from **206.07 GWh/d** (on windy cold days) to **278.34 GWh/d** a **+35% increase** (**+72.27 GWh/d**).
 * Sustained over a 30-day calm winter stretch, that extra power-sector demand burns an additional **2.17 TWh** of gas on top of baseline heating withdrawals.
 * During the **199 days** of the warmer refill season (`HDD <= 12`), gas-fired generation averaged **106.74 GWh/d**, leaving room for average net storage injections of **+464.51 GWh/d**.
 
