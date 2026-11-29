@@ -67,8 +67,8 @@ Across all cold days (`HDD > 12`), residential and industrial heating drove heav
 
 ## Repository Contents
 
-* `*.ipynb` — Jupyter notebook covering Open-Meteo API ingestion, `-6h` gas-day alignment, HDD feature engineering, SQLite queries, and data quality checks.
-* `*.sqlite` / `*.db` — Local SQLite database storing the daily gas, weather, and power tables.
-* `*.xlsx` — Multi-sheet Excel workbook with monthly balances and autumn refill scenario calculations.
-* `star_schema/` — Normalized CSV exports (`fact_daily_market.csv`, `dim_calendar.csv`, `dim_demand_condition.csv`) used in Power BI.
-* `German_Gas_Storage_Dashboard.pbix` — Interactive 2-page Power BI Desktop report.
+* `*.ipynb` Jupyter notebook covering Open-Meteo API ingestion, `-6h` gas-day alignment, HDD feature engineering, SQLite queries, and data quality checks.
+* `*.sqlite` / `*.db` Local SQLite database storing the daily gas, weather, and power tables.
+* `*.xlsx` Multi-sheet Excel workbook with monthly balances and autumn refill scenario calculations.
+* `star_schema/` Normalized CSV exports (`fact_daily_market.csv`, `dim_calendar.csv`, `dim_demand_condition.csv`) used in Power BI.
+* `German_Gas_Storage_Dashboard.pbix` Interactive 2-page Power BI Desktop report.
